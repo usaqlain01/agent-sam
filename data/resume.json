@@ -1,14 +1,1146 @@
 {
-  "_comment": "Agent Sam — Career Knowledge Base. See docs/HANDOFF.md for schema documentation.",
-  "_version": "0.3",
-  "_lastUpdated": "2026-02-28",
-  "_stage": "Stage 1 — populated from current resume. Stage 2 & 3 pending.",
-  "meta": {},
-  "summaries": {},
-  "skills": [],
-  "roles": [],
-  "education": [],
-  "certifications": [],
-  "training": [],
-  "projects": []
+  "_meta": {
+    "version": "1.1-grand",
+    "description": "Agent Sam Knowledge Base — Grand Version (all bullets including cut-for-space)",
+    "last_updated": "2026-03-01",
+    "stage": "Stage 1 of 3. Bullets sourced from approved base resume v1.0. Stage 2 adds historic resume bullets. Stage 3 adds bullets from memory.",
+    "bullet_schema": {
+      "text": "The bullet text exactly as written",
+      "tags": [
+        "drupal",
+        "ai",
+        "fullstack"
+      ],
+      "keywords": [
+        "ATS-matchable terms extracted from bullet"
+      ],
+      "impact": "Quantifiable result if available, null otherwise",
+      "source": "resume-v1 | historic | memory"
+    }
+  },
+  "header": {
+    "name": "Usman Saqlain",
+    "title_variants": {
+      "drupal": "Senior Drupal Developer & CMS Architect",
+      "ai": "Senior Full-Stack Developer / AI Solutions Engineer",
+      "fullstack": "Senior Full-Stack Developer & Cloud Engineer",
+      "grand": "Senior Full-Stack Developer / Drupal Architect / AI Solutions Engineer"
+    },
+    "contact": {
+      "location": "Chicago Metropolitan Area, IL",
+      "phone": "630-802-7363",
+      "email": "usaqlain01@gmail.com",
+      "clearance": "US Security Clearance: Active",
+      "portfolio": "usmanport.com"
+    },
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/usaqlain/",
+      "github": "https://github.com/usaqlain01",
+      "portfolio": "https://usmanport.com"
+    }
+  },
+  "summary_variants": {
+    "drupal": "Developing Web & CMS Applications using PHP, Drupal & Python Frameworks, and Restful APIs in the Backend, and JavaScript, HTML, CSS, JQuery & AngularJS libraries in the Frontend for 12+ years. Skilled in Cloud Infrastructure & Server Administration, DevOps, SecOps, CI/CD, Automation and AI Toolchains & Development.",
+    "ai": "Developing Web & CMS Applications using PHP, Drupal & Python Frameworks, and Restful APIs in the Backend, and JavaScript, HTML, CSS, JQuery & AngularJS libraries in the Frontend for 12+ years. Skilled in Cloud Infrastructure & Server Administration, DevOps, SecOps, CI/CD, Automation and AI Toolchains & Development.",
+    "fullstack": "Developing Web & CMS Applications using PHP, Drupal & Python Frameworks, and Restful APIs in the Backend, and JavaScript, HTML, CSS, JQuery & AngularJS libraries in the Frontend for 12+ years. Skilled in Cloud Infrastructure & Server Administration, DevOps, SecOps, CI/CD, Automation and AI Toolchains & Development."
+  },
+  "skills": {
+    "programming_languages": [
+      "PHP",
+      "Python",
+      "SQL",
+      "JavaScript",
+      "JQuery",
+      "Node.js",
+      "HTML5",
+      "CSS3",
+      "TWIG",
+      "YAML",
+      "BASH"
+    ],
+    "frameworks_libraries": [
+      "Drupal 7/8/9/10 Decoupled",
+      "Symfony",
+      "AngularJS",
+      "Node.js",
+      "React",
+      "Next.js",
+      "FastAPI"
+    ],
+    "database_cache_storage": [
+      "MySQL",
+      "NoSQL",
+      "ElasticSearch",
+      "Varnish",
+      "Redis",
+      "MongoDB",
+      "Oracle",
+      "S3",
+      "Solr"
+    ],
+    "ai_llm_platforms": [
+      "Claude (Anthropic)",
+      "ChatGPT (OpenAI)",
+      "Gemini (Google)",
+      "Cursor AI",
+      "GitHub Copilot"
+    ],
+    "ai_frameworks_solutions": [
+      "CrewAI",
+      "LangChain",
+      "LangGraph",
+      "MCP Servers",
+      "RAG",
+      "Agentic Workflows",
+      "Prompt Engineering"
+    ],
+    "frontend_theming": [
+      "Tailwind",
+      "DaisyUI",
+      "WCAG 2.2",
+      "Reusable Components",
+      "Sass",
+      "Bootstrap",
+      "Grid Layout",
+      "SEO"
+    ],
+    "cloud_infrastructure": [
+      "AWS (EC2, RDS, S3)",
+      "Vercel",
+      "Azure",
+      "GCP",
+      "Acquia",
+      "Networking",
+      "CDN",
+      "DNS",
+      "Serverless",
+      "CLI",
+      "IaC"
+    ],
+    "cicd_delivery": [
+      "Jenkins",
+      "TeamCity",
+      "CircleCI",
+      "Travis CI",
+      "Docker",
+      "AIOps",
+      "Automated Scripting",
+      "Release Mgmt.",
+      "VCS"
+    ],
+    "testing_monitoring": [
+      "PHPUnit",
+      "Functional Test Coding",
+      "JMeter",
+      "Behat",
+      "Selenium",
+      "SonarQube",
+      "AI Monitoring"
+    ],
+    "sdlc_fundamentals": [
+      "Agile",
+      "Jira",
+      "GitHub",
+      "Planning",
+      "Automation & Migration Support",
+      "Autonomous Agent Loops"
+    ],
+    "technical_tools": [
+      "WSL2",
+      "GitLab",
+      "DDEV",
+      "Lando",
+      "Bitbucket",
+      "Docker",
+      "Composer",
+      "Jupyter",
+      "Colab",
+      "Task Chaining"
+    ]
+  },
+  "experience": [
+    {
+      "company": "Genesys Works",
+      "title": "Drupal, React & AI Applications Lead",
+      "location": "Remote | Houston, TX",
+      "dates": {
+        "start": "2025-11",
+        "end": "present"
+      },
+      "summary": "Built Drupal Alumni Portal and Next.js Partner Portal with AI-powered tooling and cross-platform integrations.",
+      "bullets": [
+        {
+          "id": "gw-01",
+          "text": "Converted Figma wireframes into a functional Alumni Portal modeled after LinkedIn’s UX patterns.",
+          "tags": [
+            "drupal",
+            "fullstack"
+          ],
+          "keywords": [
+            "Figma",
+            "Alumni Portal",
+            "LinkedIn",
+            "UX",
+            "wireframes",
+            "frontend"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "gw-02",
+          "text": "Designed application and systems architecture for both Alumni and Partner Portal solutions.",
+          "tags": [
+            "fullstack",
+            "drupal"
+          ],
+          "keywords": [
+            "systems architecture",
+            "Alumni Portal",
+            "Partner Portal",
+            "architecture design"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "gw-03",
+          "text": "Built interactive dashboards and control structures in Next.js using AI-assisted development.",
+          "tags": [
+            "fullstack",
+            "ai"
+          ],
+          "keywords": [
+            "Next.js",
+            "dashboards",
+            "AI-assisted",
+            "React",
+            "interactive"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "gw-04",
+          "text": "Implemented Azure Functions as an API gateway connecting application portals to Salesforce.",
+          "tags": [
+            "fullstack"
+          ],
+          "keywords": [
+            "Azure Functions",
+            "API gateway",
+            "Salesforce",
+            "serverless",
+            "integration"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "gw-05",
+          "text": "Integrated RAG-based chatbots and MCP server connections across applications and services.",
+          "tags": [
+            "ai",
+            "fullstack"
+          ],
+          "keywords": [
+            "RAG",
+            "chatbots",
+            "MCP",
+            "AI integration",
+            "LLM"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "gw-06",
+          "text": "Configured Moodle LMS integrations with custom Drupal entities serving as its presentation layer.",
+          "tags": [
+            "drupal"
+          ],
+          "keywords": [
+            "Moodle",
+            "LMS",
+            "Drupal",
+            "entities",
+            "integration",
+            "presentation layer"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "gw-07",
+          "text": "Developed custom Drupal modules and connectors for task management, to-do tracking and relationships.",
+          "tags": [
+            "drupal"
+          ],
+          "keywords": [
+            "Drupal modules",
+            "custom development",
+            "connectors",
+            "task management"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "gw-08",
+          "text": "Applied AI tooling across the SDLC to bridge SME gaps, automate QA and accelerate delivery.",
+          "tags": [
+            "ai",
+            "drupal",
+            "fullstack"
+          ],
+          "keywords": [
+            "AI tooling",
+            "SDLC",
+            "QA automation",
+            "delivery acceleration",
+            "AI-assisted development"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "gw-09",
+          "text": "Architected data flow pipelines between portals, Salesforce and third-party API gateways.",
+          "tags": [
+            "fullstack"
+          ],
+          "keywords": [
+            "data flow",
+            "pipelines",
+            "Salesforce",
+            "API gateways",
+            "architecture"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        }
+      ]
+    },
+    {
+      "company": "Concept Plus LLC (Federal Contractor: HHS USA)",
+      "title": "Senior Drupal Developer",
+      "location": "Remote | Fairfax, VA",
+      "dates": {
+        "start": "2024-12",
+        "end": "2025-10"
+      },
+      "summary": "Develop, Deploy, Maintain and Migrate all Web Applications for Health & Human Services.",
+      "bullets": [
+        {
+          "id": "cp-01",
+          "text": "Developed New Features, Proposed Novel Solutions and Integrated Reliable APIs & Services.",
+          "tags": [
+            "drupal",
+            "fullstack"
+          ],
+          "keywords": [
+            "feature development",
+            "APIs",
+            "services",
+            "solutions"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "cp-02",
+          "text": "Deployed Code & Configurations to AWS Cloud and Maintained Robust Cloud Infrastructure.",
+          "tags": [
+            "fullstack"
+          ],
+          "keywords": [
+            "AWS",
+            "cloud deployment",
+            "infrastructure",
+            "DevOps"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "cp-03",
+          "text": "Streamlined FE using USWDS (United States Web Design System) & Reusable Paragraphs.",
+          "tags": [
+            "drupal",
+            "fullstack"
+          ],
+          "keywords": [
+            "USWDS",
+            "frontend",
+            "design system",
+            "reusable components",
+            "federal"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "cp-04",
+          "text": "Wrote Connector Modules and Designed Custom Blocks & Plugins for USA Jobs Portal API.",
+          "tags": [
+            "drupal"
+          ],
+          "keywords": [
+            "Drupal modules",
+            "plugins",
+            "USA Jobs",
+            "API",
+            "custom blocks"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "cp-05",
+          "text": "Archived and Migrated Reusable Components & Configurations between Applications.",
+          "tags": [
+            "drupal"
+          ],
+          "keywords": [
+            "migration",
+            "components",
+            "configuration management",
+            "Drupal"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "cp-06",
+          "text": "Maintained Security Features, Firewalls & Permission Policies and Integrated AMS SSO Login.",
+          "tags": [
+            "drupal",
+            "fullstack"
+          ],
+          "keywords": [
+            "security",
+            "SSO",
+            "AMS",
+            "firewalls",
+            "permissions",
+            "federal"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "cp-07",
+          "text": "Enhanced Unified Web Portal’s Search using Apache Solr and Optimized Caching via Redis.",
+          "tags": [
+            "drupal",
+            "fullstack"
+          ],
+          "keywords": [
+            "Apache Solr",
+            "Redis",
+            "search",
+            "caching",
+            "performance"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "cp-08",
+          "text": "Wrote Automation Scripts & Ansible Configurations for Content Backup & Delivery Pipelines.",
+          "tags": [
+            "fullstack"
+          ],
+          "keywords": [
+            "Ansible",
+            "automation",
+            "CI/CD",
+            "scripts",
+            "backup",
+            "pipelines"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "cp-09",
+          "text": "Established Remote Dev Environments utilizing WSL, DDEV and Docker-based Containerd Sandboxes.",
+          "tags": [
+            "fullstack",
+            "drupal"
+          ],
+          "keywords": [
+            "WSL",
+            "DDEV",
+            "Docker",
+            "dev environments",
+            "containerization"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        }
+      ]
+    },
+    {
+      "company": "MasterNode Inc. (Co-Founder: Self-Employment)",
+      "title": "Co-Founder & Technical Architect",
+      "location": "Chicago, IL",
+      "dates": {
+        "start": "2022-03",
+        "end": "2024-05"
+      },
+      "summary": "Co-founded Apps to pool & deploy Blockchain Nodes on AWS Cloud. Developed Drupal PHP BE and FE Portals using Angular SPAs & JS libraries for data visualization & plotting.",
+      "bullets": [
+        {
+          "id": "mn-01",
+          "text": "Built Web 3.0 API Gateway as a Drupal 9 Service Module for Chain Analysis & Polling Queues.",
+          "tags": [
+            "drupal",
+            "fullstack"
+          ],
+          "keywords": [
+            "Web3",
+            "API gateway",
+            "Drupal 9",
+            "blockchain",
+            "service module"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "mn-02",
+          "text": "Integrated and Customized D3.js & Charts.js libraries to enhance Data Visualization & Plotting.",
+          "tags": [
+            "fullstack"
+          ],
+          "keywords": [
+            "D3.js",
+            "Charts.js",
+            "data visualization",
+            "JavaScript",
+            "frontend"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "mn-03",
+          "text": "Implemented FE Grid Layout and Reusable Components Workflow using Emulsify toolkit.",
+          "tags": [
+            "drupal",
+            "fullstack"
+          ],
+          "keywords": [
+            "Emulsify",
+            "grid layout",
+            "components",
+            "design system",
+            "frontend"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "mn-04",
+          "text": "Designed Plugins to execute Smart Blockchain Contracts and trigger the APIs from the GUI.",
+          "tags": [
+            "fullstack"
+          ],
+          "keywords": [
+            "blockchain",
+            "smart contracts",
+            "plugins",
+            "API",
+            "Web3"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "mn-05",
+          "text": "Wrote PHPUnit Tests and performed Regression & Smoke testing periodically.",
+          "tags": [
+            "drupal",
+            "fullstack"
+          ],
+          "keywords": [
+            "PHPUnit",
+            "testing",
+            "regression",
+            "smoke testing",
+            "QA"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "mn-06",
+          "text": "Maintained Federal Accessibility, Digital Finance, SEO, W3C & WCAG Guidelines and Policies.",
+          "tags": [
+            "drupal",
+            "fullstack"
+          ],
+          "keywords": [
+            "WCAG",
+            "accessibility",
+            "SEO",
+            "W3C",
+            "compliance",
+            "federal"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "mn-07",
+          "text": "Leveraged AI Tools like CoPilot, Notebook & GPT to automate Services & API Code Generation.",
+          "tags": [
+            "ai",
+            "fullstack"
+          ],
+          "keywords": [
+            "GitHub Copilot",
+            "GPT",
+            "AI tools",
+            "code generation",
+            "automation"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "mn-08",
+          "text": "Co-founded the company and managed hands-on Dev. & Delivery of the Digital Platform.",
+          "tags": [
+            "fullstack"
+          ],
+          "keywords": [
+            "co-founder",
+            "startup",
+            "platform delivery",
+            "leadership"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        }
+      ]
+    },
+    {
+      "company": "HNI Corporation",
+      "title": "Senior Drupal Developer",
+      "location": "Glen Ellyn, IL | Muscatine, IA",
+      "dates": {
+        "start": "2019-08",
+        "end": "2022-03"
+      },
+      "summary": "Built complete E-Commerce Solutions, provisioned Cloud Infrastructure & CI/CD Pipelines.",
+      "bullets": [
+        {
+          "id": "hni-01",
+          "text": "Migrated legacy Drupal 6, 7, and WordPress Apps into Containerized Drupal 8 & 9 Environments.",
+          "tags": [
+            "drupal"
+          ],
+          "keywords": [
+            "migration",
+            "Drupal 6",
+            "Drupal 7",
+            "Drupal 8",
+            "Drupal 9",
+            "WordPress",
+            "containerization"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "hni-02",
+          "text": "Installed ElasticSearch Engine and indexed data for consistent cross-site searchability.",
+          "tags": [
+            "drupal",
+            "fullstack"
+          ],
+          "keywords": [
+            "ElasticSearch",
+            "search",
+            "indexing",
+            "cross-site"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "hni-03",
+          "text": "Implemented Lando Service to simplify Docker Containerization & Automated ENV builds.",
+          "tags": [
+            "fullstack"
+          ],
+          "keywords": [
+            "Lando",
+            "Docker",
+            "containerization",
+            "dev environment",
+            "automation"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "hni-04",
+          "text": "Administered Modules, Themes & Vendors and Optimized the Composer Version Constraints.",
+          "tags": [
+            "drupal"
+          ],
+          "keywords": [
+            "Composer",
+            "modules",
+            "themes",
+            "dependency management",
+            "Drupal"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "hni-05",
+          "text": "Researched and Implemented open-source Web3 & PHP Solutions as Modules & Extensions.",
+          "tags": [
+            "drupal",
+            "fullstack"
+          ],
+          "keywords": [
+            "Web3",
+            "PHP",
+            "open-source",
+            "modules",
+            "research"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        }
+      ]
+    },
+    {
+      "company": "Walgreens / Photon I.T.",
+      "title": "Software Engineer",
+      "location": "Deerfield, IL",
+      "dates": {
+        "start": "2018-09",
+        "end": "2019-08"
+      },
+      "summary": "Transitioned entire Oracle Ecosystem to a modern PHP CMS and Optimized performance.",
+      "bullets": [
+        {
+          "id": "wg-01",
+          "text": "Migrated Oracle Data Structures into Drupal Nodes & Entities and Modeled Type Relationships.",
+          "tags": [
+            "drupal"
+          ],
+          "keywords": [
+            "Oracle",
+            "migration",
+            "Drupal",
+            "entities",
+            "data modeling"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "wg-02",
+          "text": "Decoupled the Frontend using Angular SPA and built a custom API Gateway Module.",
+          "tags": [
+            "fullstack",
+            "drupal"
+          ],
+          "keywords": [
+            "Angular",
+            "SPA",
+            "decoupled",
+            "API gateway",
+            "Drupal module"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "wg-03",
+          "text": "Optimized DBs, configured CDNs, and integrated Varnish Cache to reduce latency.",
+          "tags": [
+            "fullstack"
+          ],
+          "keywords": [
+            "database optimization",
+            "CDN",
+            "Varnish",
+            "caching",
+            "performance"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "wg-04",
+          "text": "Identified bottlenecks through rigorous load testing and debugged them systematically.",
+          "tags": [
+            "fullstack"
+          ],
+          "keywords": [
+            "load testing",
+            "debugging",
+            "performance",
+            "bottleneck analysis"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "wg-05",
+          "text": "Saved millions replacing Oracle & Support Contracts with Drupal without performance loss.",
+          "tags": [
+            "drupal",
+            "fullstack"
+          ],
+          "keywords": [
+            "cost savings",
+            "Oracle replacement",
+            "Drupal",
+            "migration"
+          ],
+          "impact": "Saved millions in Oracle licensing and support contracts",
+          "source": "resume-v1"
+        }
+      ]
+    },
+    {
+      "company": "BuiltIn Inc.",
+      "title": "Developer",
+      "location": "Chicago, IL",
+      "dates": {
+        "start": "2018-01",
+        "end": "2018-07"
+      },
+      "summary": "Built listing Apps on distributed cloud containers and Integrated 3rd party APIs & Services.",
+      "bullets": [
+        {
+          "id": "bi-01",
+          "text": "Built a modern Drupal Multisite with automated pipelines & workflow per metropolitan area.",
+          "tags": [
+            "drupal"
+          ],
+          "keywords": [
+            "Drupal multisite",
+            "automation",
+            "pipelines",
+            "workflow"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "bi-02",
+          "text": "Prototyped and reverse-engineered popular features and wrote Crawlers to automate listings.",
+          "tags": [
+            "fullstack"
+          ],
+          "keywords": [
+            "prototyping",
+            "crawlers",
+            "automation",
+            "reverse engineering"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "bi-03",
+          "text": "Administered P2C Migration for the Server Infra. and provisioned the Digital Hybrid Network.",
+          "tags": [
+            "fullstack"
+          ],
+          "keywords": [
+            "migration",
+            "server infrastructure",
+            "networking",
+            "cloud"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "bi-04",
+          "text": "Delivered rapid buildouts under pressure for limited time & minimal resources for the startup.",
+          "tags": [
+            "fullstack"
+          ],
+          "keywords": [
+            "startup",
+            "rapid delivery",
+            "resourcefulness"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        }
+      ]
+    },
+    {
+      "company": "Caxy Interactive",
+      "title": "Web Developer",
+      "location": "Chicago, IL",
+      "dates": {
+        "start": "2015-04",
+        "end": "2017-06"
+      },
+      "summary": "Built & Maintained a variety of Web/Mobile Apps using PHP MVCs, Drupal CMS & JS Frameworks.",
+      "bullets": [
+        {
+          "id": "cx-01",
+          "text": "Built Full-Stack PHP and Drupal CMS Solutions for Chicago Field Museum & Cornell University.",
+          "tags": [
+            "drupal",
+            "fullstack"
+          ],
+          "keywords": [
+            "PHP",
+            "Drupal",
+            "Field Museum",
+            "Cornell University",
+            "CMS"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "cx-02",
+          "text": "Contributed Modules & Patches and volunteered as a Maintainer for drupal.org community.",
+          "tags": [
+            "drupal"
+          ],
+          "keywords": [
+            "drupal.org",
+            "open source",
+            "community",
+            "maintainer",
+            "patches"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "cx-03",
+          "text": "Wrote entire Unit & Functional testing suites for Drupal, Symfony & Laravel Applications.",
+          "tags": [
+            "drupal",
+            "fullstack"
+          ],
+          "keywords": [
+            "unit testing",
+            "functional testing",
+            "Symfony",
+            "Laravel",
+            "QA"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "cx-04",
+          "text": "Designed Responsive & WCAG-compliant UI/UX and Optimized SEO on Web Applications.",
+          "tags": [
+            "fullstack"
+          ],
+          "keywords": [
+            "responsive design",
+            "WCAG",
+            "UI/UX",
+            "SEO",
+            "accessibility"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "cx-05",
+          "text": "Supported multiple projects simultaneously, enhancing Time & Workflow Management skills.",
+          "tags": [
+            "fullstack"
+          ],
+          "keywords": [
+            "project management",
+            "multitasking",
+            "workflow"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        }
+      ]
+    },
+    {
+      "company": "Star Smile",
+      "title": "Web Developer",
+      "location": "Gurnee, IL",
+      "dates": {
+        "start": "2011-12",
+        "end": "2015-03"
+      },
+      "summary": "Transitioned the website into a CMS App. and Migrated its Server Infra. to Cloud PaaS.",
+      "bullets": [
+        {
+          "id": "ss-01",
+          "text": "Delivered a rapid buildout with limited resources using WordPress & Initiated Git & Jira tools.",
+          "tags": [
+            "fullstack"
+          ],
+          "keywords": [
+            "WordPress",
+            "Git",
+            "Jira",
+            "rapid delivery",
+            "CMS"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "ss-02",
+          "text": "Designed a Responsive & WCAG compliant UI/UX and Optimized SEO & Templating Engine.",
+          "tags": [
+            "fullstack"
+          ],
+          "keywords": [
+            "responsive design",
+            "WCAG",
+            "UI/UX",
+            "SEO",
+            "accessibility"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "ss-03",
+          "text": "Administered P2C Migration for the Server Infra. and provisioned the Digital Hybrid Network.",
+          "tags": [
+            "fullstack"
+          ],
+          "keywords": [
+            "migration",
+            "server infrastructure",
+            "networking",
+            "cloud"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        },
+        {
+          "id": "ss-04",
+          "text": "Realized steady growth through maintaining high Performance, Availability, and Scalability.",
+          "tags": [
+            "fullstack"
+          ],
+          "keywords": [
+            "performance",
+            "availability",
+            "scalability",
+            "growth"
+          ],
+          "impact": null,
+          "source": "resume-v1"
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Northeastern University",
+      "degree": "B.Sc in Computer Science",
+      "location": "Chicago, IL",
+      "date": "2011-12"
+    }
+  ],
+  "certifications": [
+    {
+      "provider": "Acquia Cloud Platform",
+      "name": "Drupal 8 Foundations",
+      "date": "2016-05"
+    },
+    {
+      "provider": "Amazon Web Services",
+      "name": "Solutions Architect Associate",
+      "date": "2017-10"
+    },
+    {
+      "provider": "Amazon Web Services",
+      "name": "Developer Associate",
+      "date": "2017-10"
+    }
+  ],
+  "ai_training": [
+    {
+      "provider": "DeepLearning.AI",
+      "course": "Claude Code Agentic Coding",
+      "status": "enrolled",
+      "date": null
+    },
+    {
+      "provider": "DeepLearning.AI",
+      "course": "Multi AI Agent Systems with CrewAI",
+      "status": "enrolled",
+      "date": null
+    },
+    {
+      "provider": "DeepLearning.AI",
+      "course": "Build Apps with LangChain",
+      "status": "enrolled",
+      "date": null
+    },
+    {
+      "provider": "DeepLearning.AI",
+      "course": "Build AI Apps with MCP Servers",
+      "status": "enrolled",
+      "date": null
+    }
+  ],
+  "_stats": {
+    "total_bullets": 49,
+    "total_roles": 8,
+    "bullets_per_role": {
+      "Genesys Works": 9,
+      "Concept Plus LLC": 9,
+      "MasterNode Inc.": 8,
+      "HNI Corporation": 5,
+      "Walgreens / Photon I.T.": 5,
+      "BuiltIn Inc.": 4,
+      "Caxy Interactive": 5,
+      "Star Smile": 4
+    },
+    "stage1_coverage": "~20% of target depth (30 per role)",
+    "grand_version_notes": {
+      "bullets_cut_for_space": {
+        "gw-02": "Designed application and systems architecture for both Alumni and Partner Portal solutions.",
+        "cp-05": "Archived and Migrated Reusable Components & Configurations between Applications.",
+        "mn-03": "Implemented FE Grid Layout and Reusable Components Workflow using Emulsify toolkit.",
+        "mn-05": "Wrote PHPUnit Tests and performed Regression & Smoke testing periodically.",
+        "mn-08": "Co-founded the company and managed hands-on Dev. & Delivery of the Digital Platform."
+      },
+      "skill_line_cut": "Soft Skills & Expertise (entire line removed)",
+      "philosophy": "All cut content remains in this database for hot-swap when JD requires it"
+    },
+    "supplementary_skills_added_grand": [
+      "YAML",
+      "BASH",
+      "FastAPI",
+      "Tailwind",
+      "DaisyUI",
+      "Vercel",
+      "Azure",
+      "GCP",
+      "Docker (CI/CD)",
+      "AIOps",
+      "AI Monitoring",
+      "Autonomous Agent Loops",
+      "Task Chaining"
+    ]
+  }
 }
