@@ -1,0 +1,14 @@
+{
+  "_comment": "Agent Sam — Career Knowledge Base. See docs/HANDOFF.md for schema documentation.",
+  "_version": "0.3",
+  "_lastUpdated": "2026-02-28",
+  "_stage": "Stage 1 — populated from current resume. Stage 2 & 3 pending.",
+  "meta": {},
+  "summaries": {},
+  "skills": [],
+  "roles": [],
+  "education": [],
+  "certifications": [],
+  "training": [],
+  "projects": []
+}
